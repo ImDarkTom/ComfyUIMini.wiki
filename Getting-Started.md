@@ -1,4 +1,4 @@
-# Downloading
+# 📥Downloading
 
 It is recommended to download `Source code (zip)` from the latest release on the [releases page](https://github.com/ImDarkTom/ComfyUIMini/releases/latest) for better stability, however if you want the most up-to-date version with the most features you can clone the repo with the following command:
 
@@ -7,7 +7,7 @@ git clone https://github.com/ImDarkTom/ComfyUIMini.git
 cd ./ComfyUIMini
 ```
 
-# Quick Start
+# ⚡Quick Start
 ## Installing
 ### Using Install Script (Recommended)
 For the most straightforward installation, use the provided install script for your platform:
@@ -69,5 +69,5 @@ npm start
 
 > **Note**: You may experience a crash on first launch, this should be resolve by launching again.
 
-# Updating
+# 🔄Updating
 For updating, you can run the update script in the `./scripts/` directory for your respective platform (`.bat` for Windows, `.sh` for Linux and MacOS). 
